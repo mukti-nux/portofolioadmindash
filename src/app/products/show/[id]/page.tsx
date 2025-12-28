@@ -27,7 +27,7 @@ export default function ProductShow() {
             <TextField value={record?.title} />
 
             <Title level={5} style={{ marginTop: '16px' }}>{"Image"}</Title>
-            <Image src={record?.image_url} width={200} style={{ borderRadius: 8 }} />
+            <Image src={record?.image_url} width={200} style={{ borderRadius: 8 }} alt={record?.title} />
 
             <Title level={5} style={{ marginTop: '16px' }}>{"Description"}</Title>
             <MarkdownField value={record?.description} />

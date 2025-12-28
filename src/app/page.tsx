@@ -39,7 +39,7 @@ export default function DashboardPage() {
         <ThemedLayoutV2>
           <div style={{ padding: "24px" }}>
             <Title level={2}>Dashboard Analytics</Title>
-            <Text type="secondary">Welcome back, Admin! Here's what's happening today.</Text>
+            <Text type="secondary">Welcome back, Admin! Here&apos;s what&apos;s happening today.</Text>
 
             <Row gutter={[16, 16]} style={{ marginTop: "24px" }}>
               <Col xs={24} sm={12} lg={6}>
