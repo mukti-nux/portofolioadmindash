@@ -1,0 +1,57 @@
+.dashboard-card {
+  transition: all 0.3s ease;
+  border: 1px solid #334155 !important;
+  background: #1e293b !important;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.2);
+}
+
+.ant-card {
+  border: 1px solid #334155 !important;
+}
+
+.ant-card-head {
+  border-bottom: 1px solid #334155 !important;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.ant-table {
+  background: transparent !important;
+}
+
+.ant-table-thead > tr > th {
+  background: rgba(15, 23, 42, 0.5) !important;
+  border-bottom: 1px solid #334155 !important;
+}
+
+.ant-table-tbody > tr > td {
+  border-bottom: 1px solid #1e293b !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: rgba(59, 130, 246, 0.05) !important;
+}
+
+.ant-btn-primary {
+  box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.2);
+}
+
+.ant-btn-primary:hover {
+  box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.4);
+}
+
+.ant-input:focus, .ant-input-focused, 
+.ant-input-number:focus, .ant-input-number-focused,
+.ant-select-focused .ant-select-selector {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2) !important;
+}
+
+/* Auth Page specific override if needed */
+.ant-layout-content {
+    background-color: #0f172a !important;
+}
